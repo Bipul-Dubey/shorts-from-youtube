@@ -1,0 +1,23 @@
+# API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-dotenv>=1.0
+pydantic>=2.7
+
+# Video
+yt-dlp>=2025.1.1
+Pillow>=10.1          # caption images when ffmpeg has no libass
+
+# AI pipeline
+langgraph>=0.2
+langchain-core>=0.3
+langchain-groq>=0.2
+langchain-ollama>=0.2   # only used when LLM_PROVIDER=ollama
+groq>=0.11
+
+# UI
+streamlit>=1.50
+requests>=2.31
+
+# Optional: fully local transcription (STT_PROVIDER=local)
+# faster-whisper>=1.0
